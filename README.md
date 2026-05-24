@@ -28,7 +28,14 @@ This project demonstrates end-to-end DevOps implementation for a React applicati
 6. Application exposed using Kubernetes service
 
 ## Docker Commands
+## Docker Commands
 
 ### Build Docker Image
 ```bash
 docker build -t brain-tasks-app .
+```
+
+### Run Docker Container
+```bash
+docker run -p 3000:80 brain-tasks-app
+```

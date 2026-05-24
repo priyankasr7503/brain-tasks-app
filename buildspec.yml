@@ -1,0 +1,20 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo Installing dependencies
+
+  pre_build:
+    commands:
+      - echo Logging in to Docker Hub
+
+  build:
+    commands:
+      - echo Build started
+      - docker build -t priyarchandra/brain-tasks-app:v1 .
+      - docker push priyarchandra/brain-tasks-app:v1
+
+  post_build:
+    commands:
+      - echo Build completed successfully
